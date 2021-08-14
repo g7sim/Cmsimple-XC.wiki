@@ -1,4 +1,4 @@
-Variable 	Typ 	Description
+Variable 	Typ 	Description   (https://wiki.cmsimple-xh.org/doku.php/core_variables)
 
 $adm 	boolean 	whether the CMS is in admin mode or not
 
