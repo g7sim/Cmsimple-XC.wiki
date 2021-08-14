@@ -123,12 +123,20 @@ $pth['folder']['plugin']
 Constants
 
 A rough overview over the most important constants. For CMSimple_XH 1.6+ consult the developer documentation, where the constants are listed in the constants section of the file cms.php.
+
 Constant	Description
+
 CMSIMPLE_ROOT	absolute filepath of the installation folder
+
 CMSIMPLE_XH_BUILD	build number in format YYYYMMDDNN
-CMSIMPLE_XH_VERSION	version number (e.g. “CMSimple_XH 1.5.9”)
+
+CMSIMPLE_XH_VERSION	version number (e.g. “CMSimple_XH 1.7.3”)
+
 CMSIMPLE_XH_DATE	build date in format YYYY-MM-DD
+
 PLUGINLOADER	plugin loader has been loaded
+
 PLUGINLOADER_VERSION	version number of the plugin loader (e.g. 2.111); unmainted since early CMSimple_XH versions; use CMSIMPLE_XH_VERSION instead
+
 XH_ADM	whether the CMS is in admin mode or not (use instead of $adm since CMSimple_XH 1.5.4)
  
