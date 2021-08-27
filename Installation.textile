@@ -1,9 +1,10 @@
 Just unzip the cmsimple-zip into a directory of Your harddisk and load it up with a ftp client like filezilla portable into a subdirectory of Your webroot. Then put a domain at it and that was it. Cmsimple XC ist ready - the login is "test".
 
 You should then under "settings" fill in 
-* twice Your email 
+* twice Your email (otherwise no email mask will appear and You cannot change the password online)
 * The standard editor is Ckeditor 4 : You can change to tinymce4 or tinymce5 ( all of them have several choosable profiles - under plugins :...)
 * Then You should set FA to auto and jquery to auto as well !!!
+* Please change the password under "password" 
 
 Then Cmsimple XC is ready. Enjoy
 
