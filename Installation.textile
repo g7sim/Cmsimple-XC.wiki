@@ -2,7 +2,7 @@ Just unzip the cmsimple-zip into a directory of Your harddisk and load it up wit
 
 You should then under setting fill in 
 * twice Your email 
-* The editor is ckeditor : You can change to tinymce4 or tinymce5 (all of them have several choosable profiles - under plugins :...)
+* The editor is ckeditor : You can change to tinymce4 or tinymce5 ( all of them have several choosable profiles - under plugins :...)
 * The You should set FA to auto and jquery to auto as well
 
 Then Cmsimple XC is ready. Enjoy
