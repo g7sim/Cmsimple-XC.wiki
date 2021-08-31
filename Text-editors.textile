@@ -9,12 +9,12 @@ Cmsimple XC has 3 texteditors in the plugins directory:
 
 All editors supportr Font Awesome 5 free 5.14. For support You must eihter add
 
-<code><?php
+<?php
 // Plugin FA_XH
 if ( function_exists( 'fa_require')) {
 	fa_require();
 } else {
 	die( 'Das Template "fhs-anchorific-pure" benötigt das Fa_XH-Plugin.
 }
-
-?></code> at the head of the template ( or set FA to 'auto' in the top-menu ) .
+?>
+ at the head of the template ( or set FA to 'auto' in the top-menu ) .
