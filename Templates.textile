@@ -5,4 +5,4 @@ They have "older templates":https://github.com/g7sim/cmsimple-xh/releases/tag/1.
 
 The template development is here rather comfortable, because cmsimple has "menulevels and doc and docs":https://wiki.cmsimple-xh.org/doku.php/toc?s[]=docs for styling the pagetree.
 
-cmsimple XC has "crush":(https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer and more.
+Cmsimple XC has "crush":(https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer and more.
