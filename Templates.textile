@@ -9,7 +9,7 @@ Cmsimple XC has "crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/asse
 ...
 < head>
 <?php include 'settings.php'; ?> 
-where You can load crush and the css'es - like
+in which You can load crush and the css'es - like
 < ?php
 function crushp(){
 $crushreq = './assets/crush/CssCrush.php'; 
