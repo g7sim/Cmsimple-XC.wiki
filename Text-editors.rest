@@ -8,12 +8,12 @@ Cmsimple XC has 3 texteditors in the plugins directory:
 3. Tinymce5 comes with several choosable configurations :: Topmenu -> plugins : -> configuration --> full
 
 All editors supportr Font Awesome 5 free 5.14. For support You must eihter add
-<?php
+<code><?php
 // Plugin FA_XH
-if (function_exists('fa_require')) {
+if ( function_exists( 'fa_require')) {
 	fa_require();
 } else {
-	die('Das Template "fhs-anchorific-pure" benötigt das Fa_XH-Plugin.
+	die( 'Das Template "fhs-anchorific-pure" benötigt das Fa_XH-Plugin.
 }
 
-?> at the head of the template ( or set FA to 'auto' in the top-menu ) .
+?></code> at the head of the template ( or set FA to 'auto' in the top-menu ) .
