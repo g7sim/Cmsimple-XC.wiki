@@ -3,4 +3,4 @@ Cmsimple XC includes several Bootstrap-Templates.
 Cmsimple-Xh.org have a [Template repository](https://www.cmsimple-xh.org/de/?Template-Repository).
 They have older templates in the very old versions of cmsimple-xh which may need adaption.
 
-The template development is here rather comfortable, because cmsimple has menulevels and doc and docs for styling the pagetree.
+The template development is here rather comfortable, because cmsimple has [menulevels and doc and docs](https://wiki.cmsimple-xh.org/doku.php/toc?s[]=docs) for styling the pagetree.
