@@ -5,7 +5,7 @@ Cmsimple XC has 3 texteditors in the plugins directory:
 
 2. Tinymce comes with several choosable configurations Topmenu -> Plugins : -> configuration --> init. The configuration 'flexible' includes support for bootstrap 3 and 4(limited).
 
-3. Tinymce5 comes with several choosable configurations :: Topmenu -> plugins : -> configuration --> full
+3. Tinymce5 comes with several choosable configurations :: Topmenu -> plugins : -> configuration --> full >(there is a "Bootstrap 4 plugin":https://www.tinymce-bootstrap-plugin.com/documentation/index in the market.
 
 All editors support 'Font Awesome 5 Free 5.14'. For support You must either add
 
