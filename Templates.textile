@@ -5,7 +5,7 @@ They have "older templates":https://github.com/g7sim/cmsimple-xh/releases/tag/1.
 
 The template development is here rather comfortable, because cmsimple has "menulevels and doc and docs":https://wiki.cmsimple-xh.org/doku.php/toc?s[]=docs for styling the pagetree.
 
-Cmsimple XC has "crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir -vriable to specify an output directory for compiled files and more. You can use it with Javascript but also include a settings.php in the template :
+Cmsimple XC has "crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. You can use it with Javascript but also include a settings.php in the template :
 ...
 < head>
 <?php include 'settings.php'; ?> 
