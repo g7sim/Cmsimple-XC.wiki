@@ -20,3 +20,5 @@ if (($crushreq) == TRUE) { require_once  $crushreq;}
 $crushvar = csscrush_tag($crushcss); 
 ....
 crushp();
+
+You should avoid to applicate crush at bootstrap3.css or bootstrap4.css which are already minified and autoprefixed.
