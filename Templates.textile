@@ -16,3 +16,5 @@ $crushreq = './assets/crush/CssCrush.php';
 if (($crushreq) == TRUE) { require_once  $crushreq;}
 
 /* css files to handle */
+....
+$crushvar = csscrush_tag($crushcss); 
