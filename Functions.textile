@@ -238,7 +238,7 @@ shead
 void function shead(string $errorname)
 
 Sends header 401 resp. 404, if $errorname is '401' resp. '404'. 
-Otherwise appends $tx['error'][$errorname] as <h1> to "$o".
+Otherwise appends $tx[ 'error'][ $errorname] as < h1> to "$ o".
 
 
 sortdir
