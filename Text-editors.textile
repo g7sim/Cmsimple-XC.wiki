@@ -7,7 +7,7 @@ Cmsimple XC has 3 texteditors in the plugins directory:
 
 3. Tinymce5 comes with several choosable configurations :: Topmenu -> plugins : -> configuration --> full
 
-All editors supportr Font Awesome 5 free 5.14. For support You must eihter add
+All editors support 'Font Awesome 5 Free 5.14'. For support You must either add
 
 <?php
 // Plugin FA_XH
