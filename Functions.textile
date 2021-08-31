@@ -1,4 +1,4 @@
-Core functions (https://wiki.cmsimple-xh.org/doku.php/core_functions)
+"Core functions":https://wiki.cmsimple-xh.org/doku.php/core_functions
 
 The following list of functions will be presented in alphabetical order. This is a documentation for CMSimple_XH core developers, although several of these functions are useful for extension writers. If not otherwise noted all functions are defined in /cmsimple/cms.php.
 
