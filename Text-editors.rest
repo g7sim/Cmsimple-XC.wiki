@@ -1,0 +1,20 @@
+Cmsimple XC has 3 texteditors in the plugins directory:
+
+1. Ckeditor 4  is selected in the Configuration-menu as the standard - editor. But You can change the entry to 'tinymce4' or to 'tinymce5'.
+   Ckeditors comes with 7 choosable skins, which You can select in the topline under  Ckeditor -> Configuration.
+
+2. Tinymce comes with several choosable configurations Topmenu : -> configuration --> init. The configuration 'flexible' includes support for bootstrap 3 and 4(limited).
+
+3. Tinymce5 comes with several choosable configurations Topmenu : -> configuration --> full
+
+All editors supportr Font Awesome 5 free 5.14. For support You must eihter   
+add
+<?php
+// Plugin FA_XH
+if (function_exists('fa_require')) {
+	fa_require();
+} else {
+	die('Das Template "fhs-anchorific-pure" benötigt das Fa_XH-Plugin.
+}
+
+?> at the head of the template ( or set FA to 'auto' in the top-menu ) .
