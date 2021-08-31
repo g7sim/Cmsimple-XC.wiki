@@ -4,3 +4,5 @@ Cmsimple-Xh.org have a [Template repository](https://www.cmsimple-xh.org/de/?Tem
 They have older templates in the very old versions of cmsimple-xh which may need adaption.
 
 The template development is here rather comfortable, because cmsimple has [menulevels and doc and docs](https://wiki.cmsimple-xh.org/doku.php/toc?s[]=docs) for styling the pagetree.
+
+cmsimple XC has 'crush' under assets, which has autoprefixer and more.
