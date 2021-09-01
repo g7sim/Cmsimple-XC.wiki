@@ -5,7 +5,7 @@ They have "older templates":https://github.com/g7sim/cmsimple-xh/releases/tag/1.
 
 The template development is here rather comfortable, because cmsimple has tree-classes like "menulevels and doc and docs":https://wiki.cmsimple-xh.org/doku.php/toc?s[]=docs for styling the pagetree. 
 
-* The plugin 'toxic' allows addition of further classes to single pages.
+* The plugin 'toxic' allows addition of further classes to single pages(li's).
 At fist You have to change <?php echo toc(…)?> to <?php echo toxic(…)?> and <?php echo li(…)?> to <?php echo toxic_li(…)?>) in the template.
 Then define the comma-separated classes under toxic->configuration in the top-menu.
 
