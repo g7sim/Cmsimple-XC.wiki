@@ -1,0 +1,1 @@
+CMsimple XH is a single user flatfile Cms. The plugin register_XH 1.6 expands the Cms with a simple user- and groupmanagement, which gives users rights for certain pages.
