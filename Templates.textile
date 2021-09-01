@@ -9,7 +9,7 @@ The template development is here rather comfortable, because cmsimple has tree-c
 At fist You have to change <?php echo toc(…)?> to <?php echo toxic(…)?> and <?php echo li(…)?> to <?php echo toxic_li(…)?>) in the template.
 Then define the comma-separated classes under toxic->configuration in the top-menu.
 
-Cmsimple XC has "crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. You can use it with Javascript and php where You must include a settings.php in the template :
+Cmsimple XC has "crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. You can use it with Javascript and also with php, where You must include a settings.php in the template :
 ...
 < head>
 <?php include 'settings.php'; ?> 
