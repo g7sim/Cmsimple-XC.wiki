@@ -25,4 +25,9 @@ $crushvar = csscrush_tag($crushcss);
 ....
 crushp();
 
-You should avoid to applicate crush at bootstrap3.css or bootstrap4.css which are already minified and autoprefixed (and to seldom css-files with very deep nested structures)
+You should not applicate crush at bootstrap3(.min).css or bootstrap4(.min).css which are already minified and autoprefixed (and to seldom css-files with very deep nested structures)
+
+* You can add css - files with Php like:
+Var1 = file_get_contents(./..../file1.css);
+var1 .= file_get_contents(./..../filee.css);
+Var1 .= file_get_contents(./..../file3.css); 
