@@ -4,6 +4,7 @@ Cmsimple-Xh.org have a "Template repository":https://www.cmsimple-xh.org/de/?Tem
 There are also "older templates":https://github.com/g7sim/cmsimple-xh/releases/tag/1.6.10 in the very old versions of cmsimple-xh, which may need adaptions. 
 Most templates have no autoprefixer-adaptions (bootstrap.css has inbuilt vendor fixes) but the accompanying stylesheet.css  has not.  
 If You want the prefixes (Mac etc.), You can paste the styleshhet into "Online Autoprefixer":http://www.cssdrive.com/cssautoprefixer/.
+
 == The Menu ==
 The template development is here rather comfortable, because cmsimple has tree-classes like "menulevels and doc and docs":https://wiki.cmsimple-xh.org/doku.php/toc?s[]=docs for styling the pagetree. 
 
