@@ -7,8 +7,8 @@ If You want the prefixes (Mac etc.), You can paste the styleshhet into "Online A
 
 The template development is here rather comfortable, because cmsimple has tree-classes like "menulevels and doc and docs":https://wiki.cmsimple-xh.org/doku.php/toc?s[]=docs for styling the pagetree. 
 
-* The plugin 'toxic' allows addition of further classes to single pages(li's), so that such li#s can be styled with :before etc. or : li.class a:before...
-* To activate this function You have to change < ?php echo toc(…)?> to < ?php echo toxic(…)?> and < ?php echo li(…)?> to < ?php echo toxic_li(…)?> ) in the template. At the moment it functions only with li(hc,1) and not with only-toc - menus-
+* The plugin 'toxic' allows addition of further classes to single pages(li's), so that such li's can be styled with :before etc. or : li.class a:before{...}
+* To activate this function You have to change < ?php echo toc(…)?> to < ?php echo toxic(…)?> and < ?php echo li(…)?> to < ?php echo toxic_li(…)?> ) in the template.htm. At the moment toxic functions only with li(hc,1) and not with only-toc - menus-
 The comma-separated classes must be defined in the top-menu  under toxic->configuration.
 
 Cmsimple XC has "crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. You can use it with Javascript and also with Php, where You must include a settings.php in the template :
