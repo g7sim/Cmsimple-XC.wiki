@@ -21,6 +21,8 @@ Cmsimple XC has "crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/asse
 in which You can load crush and the css'es - like
 
 < ?php
+const csscrush = require('csscrush');
+
 function crushp(){
 $crushreq = './assets/crush/CssCrush.php'; 
 if (($crushreq) == TRUE) { require_once  $crushreq;}
