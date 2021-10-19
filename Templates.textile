@@ -12,7 +12,7 @@ The template development is here rather comfortable, because cmsimple has tree-c
 * To activate this function You have to change < ?php echo toc(…)?> to < ?php echo toxic(…)?> and < ?php echo li(…)?> to < ?php echo toxic_li(…)?> ) in the template.htm. At the moment toxic functions only with li(hc,1) and not with only-toc - menus.
 The comma-separated classes must be defined in the top-menu  under toxic -> configuration.
 
-* Cmsimple-XC has menulevels for the ul's. Other methods are : ul.menulevel2 li:nth-child(n) { color: #ccc; } - or add a class with Jquery or with pure <javascritp :  var style1 = document.getElementById("div1"); style1.classList.add("div1");
+* Cmsimple-XC has menulevels for the ul's. Other methods are : ul.menulevel2 li:nth-child(n) { color: #ccc; } - or add a class with Jquery or with pure javascript :  var style1 = document.getElementById("div1"); style1.classList.add("cls2");
 
 == CSS-Prefixer and Minifier ==
 Cmsimple XC has "css-crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. You can use it with Javascript and also with Php, where You must include a settings.php in the template (have a look at "Echoplex-Start":https://the-echoplex.net/csscrush/#getting-started--php) :
