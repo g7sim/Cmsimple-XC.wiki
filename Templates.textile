@@ -24,7 +24,7 @@ in which You can load crush and the css'es - like
 < ?php
 const csscrush = require('csscrush');
 
-function crushp(){
+* function crushp(){
 $crushreq = './assets/crush/CssCrush.php'; 
 if (($crushreq) == TRUE) { require_once  $crushreq;}
 
