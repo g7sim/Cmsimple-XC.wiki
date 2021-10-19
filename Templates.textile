@@ -29,12 +29,14 @@ $crushreq = './assets/crush/CssCrush.php';
 if (($crushreq) == TRUE) { require_once  $crushreq;}
 
 /* css files to handle */
-echo csscrush_tag('css/styles.css');
-....
+csscrush_tag('css/styles.css');
+csscrush.watch('./css/styles.css');
+....}
+crushp();
+
 $crushvar = csscrush_tag($crushcss); // Compiles the CSS file and contains the following link tag:
 <link rel="stylesheet" href="css/styles.crush.css" media="all" />
 ....
-crushp();
 
 You should not applicate crush at bootstrap3(.min).css or bootstrap4(.min).css, which are already minified and autoprefixed (or to seldom css-files with very deep nested structures.) Files referenced with the @import directive are inlined directly to save on http requests. 
 // Compile and watch file. Returns event emitter (triggers 'data' on compile) : csscrush.watch('./styles.css');
