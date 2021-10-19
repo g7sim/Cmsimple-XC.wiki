@@ -30,7 +30,7 @@ $crushvar = csscrush_tag($crushcss);
 ....
 crushp();
 
-You should not applicate crush at bootstrap3(.min).css or bootstrap4(.min).css, which are already minified and autoprefixed (or to seldom css-files with very deep nested structures.)
+You should not applicate crush at bootstrap3(.min).css or bootstrap4(.min).css, which are already minified and autoprefixed (or to seldom css-files with very deep nested structures.) Files referenced with the @import directive are inlined directly to save on http requests. 
 // Compile and watch file. Returns event emitter (triggers 'data' on compile) : csscrush.watch('./styles.css');
 
 * You can add css - files with Php like:
