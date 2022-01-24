@@ -15,7 +15,9 @@ The comma-separated classes must be defined in the top-menu  under toxic -> conf
 * Cmsimple-XC has menulevels for the ul's. Other methods are : ul.menulevel2 li:nth-child(n) { color: #ccc; } - or add a class with Jquery or with pure javascript :  var x1 = document.getElementById("div1"); x1.classList.add("cls2"); (var x1 = document.getElementsByClassName("cls1");)
 
 == CSS-Prefixer and Minifier ==
-Cmsimple XC has "css-crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. You can use it with Javascript and also with Php, where You must include a settings.php in the template (have a look at "Echoplex-Start":https://the-echoplex.net/csscrush/#getting-started--php) :
+Cmsimple XC has "css-crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. 
+Please use version 3 only for php7.x.  
+You can use it with Javascript and also with Php, where You must include a settings.php in the template (have a look at "Echoplex-Start":https://the-echoplex.net/csscrush/#getting-started--php) :
 ...
 < head>
 < ?php include 'settings.php'; ?>  or better if(file_exists('settings.php')) include 'settings.php';
