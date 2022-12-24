@@ -1,4 +1,4 @@
-See also  "new dokumentation":https://wiki.cmsimple-xh.org/?for-developers/cms-core/variables-and-constants or old "archived dokumentation":https://wiki.cmsimple-xh.org/archiv/doku.php/developers_manual#system_core
+See also  "new official documentation":https://wiki.cmsimple-xh.org/?for-developers/cms-core/variables-and-constants or old "archived documentation":https://wiki.cmsimple-xh.org/archiv/doku.php/developers_manual#system_core
 
 ***
 
