@@ -2,14 +2,14 @@ See also  "new dokumentation":https://wiki.cmsimple-xh.org/?for-developers/cms-c
 
 ***
 
-Variable  -----  Typ  -----  Description 
-$adm 	boolean 	whether the CMS is in admin mode or not
+Variable  //  Typ  //  Description 
+$adm 	// boolean 	// whether the CMS is in admin mode or not
 
-$bjs 	string	JavaScript area at the end of the <body> element
+$bjs //	string // JavaScript area at the end of the <body> element
 
-$c 	array 	content-array (content, divided according to headings h1-hn)
+$c //	array 	// content-array (content, divided according to headings h1-hn)
 
-$cf 	array 	contains all config data from config.php
+$cf  //	array //	contains all config data from config.php
 
 $cl 	integer 	number of all pages
 
