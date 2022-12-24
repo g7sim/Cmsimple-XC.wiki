@@ -1,5 +1,8 @@
-Variable 	Typ 	Description   (https://wiki.cmsimple-xh.org/?for-developers/cms-core/variables-and-constants) oder old "archived dokumentation":https://wiki.cmsimple-xh.org/archiv/doku.php/developers_manual#system_core
+See also  "new dokumentation":https://wiki.cmsimple-xh.org/?for-developers/cms-core/variables-and-constants) or old "archived dokumentation":https://wiki.cmsimple-xh.org/archiv/doku.php/developers_manual#system_core
 
+***
+
+Variable  -----  Typ  -----  Description 
 $adm 	boolean 	whether the CMS is in admin mode or not
 
 $bjs 	string	JavaScript area at the end of the <body> element
