@@ -1,4 +1,4 @@
-Variable 	Typ 	Description   (https://wiki.cmsimple-xh.org/doku.php/core_variables) oder die "neue doku auf bplaced":http://fhs.bplaced.net/xh-wiki/?fuer-entwickler/cms-core/pfade&search=template
+Variable 	Typ 	Description   (https://wiki.cmsimple-xh.org/?for-developers/cms-core/variables-and-constants) oder old "archived dokumentation":https://wiki.cmsimple-xh.org/archiv/doku.php/developers_manual#system_core
 
 $adm 	boolean 	whether the CMS is in admin mode or not
 
