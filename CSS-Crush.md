@@ -1,4 +1,5 @@
 == CSS-Prefixer and Minifier ==
+
 _Cmsimple XC_ has "css-crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. 
 
 You can run it with Javascript and also with Php, where You must include a settings.php in the template (have a look at "Echoplex-Start":https://the-echoplex.net/csscrush/#getting-started--php) or insert crush-php-code directly in the template before : </head>
