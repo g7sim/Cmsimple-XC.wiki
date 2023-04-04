@@ -1,6 +1,7 @@
 Cmsimple XC includes several Bootstrap-Templates for "Bootstrap3":https://github.com/g7sim/Bootstrap3-XH and "Bootstrap 4":https://github.com/g7sim/Bootstrap4-XH and "Smartmenu-templates":https://github.com/g7sim/Smartmenus-XH.
 
-Cmsimple-Xh.org have a "Template repository":https://www.cmsimple-xh.org/de/?Template-Repository.
+*** Cmsimple-Xh.org have a "Template repository":https://www.cmsimple-xh.org/de/?Template-Repository.
+
 There are also "older templates":https://github.com/g7sim/cmsimple-xh/releases/tag/1.6.10 in the very old versions of cmsimple-xh, which may need adaptions. 
 Most templates have no autoprefixer-adaptions (bootstrap.css has inbuilt vendor fixes) but the accompanying stylesheet.css  has not.  
 If You want the prefixes (Mac etc.), You can paste the styleshhet into "Online Autoprefixer":http://www.cssdrive.com/cssautoprefixer/.
@@ -14,36 +15,3 @@ The comma-separated classes must be defined in the top-menu  under toxic -> conf
 
 * Cmsimple-XC has menulevels for the ul's. Other methods are : ul.menulevel2 li:nth-child(n) { color: #ccc; } - or add a class with Jquery or with pure javascript :  var x1 = document.getElementById("div1"); x1.classList.add("cls2"); (var x1 = document.getElementsByClassName("cls1");)
 
-== CSS-Prefixer and Minifier ==
-Cmsimple XC has "css-crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. 
-Please use version 3 only for php7.x.  
-You can use it with Javascript and also with Php, where You must include a settings.php in the template (have a look at "Echoplex-Start":https://the-echoplex.net/csscrush/#getting-started--php) :
-...
-< head>
-< ?php include 'settings.php'; ?>  or better if(file_exists('settings.php')) include 'settings.php';
-in which You can load crush and the css'es - like
-
-< ?php
-const csscrush = require('csscrush');
-
-* function crushp(){
-$crushreq = './assets/crush/CssCrush.php'; 
-if (($crushreq) == TRUE) { require_once  $crushreq; }
-
-/* css files to handle */
-csscrush_tag('css/styles.css');
-csscrush.watch('./css/styles.css');
-....}
-crushp();
-
-$crushvar = csscrush_tag($crushcss); // Compiles the CSS file and contains the following link tag:
-< link rel="stylesheet" href="css/styles.crush.css" media="all" / >
-....
-
-You should not applicate crush at bootstrap3(.min).css or bootstrap4(.min).css, which are already minified and autoprefixed (or to seldom css-files with very deep nested structures.) Files referenced with the @import directive are inlined directly to save on http requests. 
-// Compile and watch file. Returns event emitter (triggers 'data' on compile) : csscrush.watch('./styles.css');
-
-* You can add css - files with Php like:
-Var1 = file_get_contents(./..../file1.css);
-var1 .= file_get_contents(./..../filee.css);
-Var1 .= file_get_contents(./..../file3.css); 
