@@ -5,7 +5,7 @@ _Vendor Prefixes_ are necessary for "Chrome and other browsers":https://www.lear
 _Cmsimple XC_ has "css-crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which includes autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. 
 "Autoprefixer":https://autoprefixer.github.io/ and others need node.js or are executed as Javascript.
 
-You can run it with Javascript and also with Php, where You must include a settings.php in the template (have a look at "Echoplex-Start":https://the-echoplex.net/csscrush/#getting-started--php) or insert crush-php-code directly in the template before : < /head>
+You can run "Css-Crush":https://github.com/gtbu/css-crush-p8 with Javascript and also with Php, where You must include a settings.php in the template (have a look at "Echoplex-Start":https://the-echoplex.net/csscrush/#getting-started--php) or insert crush-php-code directly in the template before : < /head>
 
 ***
 
