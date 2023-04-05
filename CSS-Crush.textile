@@ -45,7 +45,7 @@ echo csscrush_tag($file1);
 and rename the stylesheet.css to stylecrush.css. Then make an empty new stylesheet.css for already prefixed and minimized css-files.
 Files referenced with the @import directive are inlined directly to save on http requests. 
 
-You should not applicate crush at bootstrap3.min.css or bootstrap4.min.css, which are already minified and prefixed (or to seldom css-files with very deep nested structures.) but @import them in the now empty stylesheet.css. 
+You should not applicate css-crush on  bootstrap3.min.css or bootstrap4.min.css or similar files, which are already minified and prefixed (or to rare css-files with very deep nested structures.) but @import them in the now empty stylesheet.css. 
 
 ***
 
