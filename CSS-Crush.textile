@@ -33,9 +33,8 @@ $crushvar = csscrush_tag($crushcss); // Compiles the CSS file and contains the f
 
 ***
 
-** **Since** Cmsimple XH 8.2 css-crush is now automatic called in the userfunctions.php.
-You can now call it in a parallel settings.php or in the template with :
-<code>
+** **Since** Cmsimple XH 8.2 css-crush is now automatic initiated in the userfunctions.php.
+You can now call it in a parallel settings.php or direct in the template with :
 .....
 < ?php echo head();
 $file1 = __DIR__ . '/stylecrush.css';
