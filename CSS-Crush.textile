@@ -1,5 +1,7 @@
 == CSS-Prefixer and Minifier ==
 
+"Vendor Prefixes":https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix?retiredLocale=de are necessary for "Chrome and other browsers":https://www.learnhowtoprogram.com/user-interfaces/advanced-css-features/browser-compatibility-and-vendor-prefixes.
+
 _Cmsimple XC_ has "css-crush":https://github.com/g7sim/cmsimple-XH-CL/tree/master/assets/crush under /assets, which has autoprefixer, minifier, output_dir-variable (among others) to specify an output directory for compiled files and more. 
 "Autoprefixer":https://autoprefixer.github.io/ and others need node.js or are executed as Javascript.
 
