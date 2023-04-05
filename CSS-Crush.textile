@@ -46,6 +46,8 @@ Files referenced with the @import directive are inlined directly to save on http
 
 You should not applicate crush at bootstrap3.min.css or bootstrap4.min.css, which are already minified and prefixed (or to seldom css-files with very deep nested structures.) but @import them in the now empty stylesheet.css. 
 
+***
+
 // Compile and watch file. Returns event emitter (triggers 'data' on compile) : csscrush.watch('./styles.css');
 
 * P.S. You can also add css - files with Php like:
