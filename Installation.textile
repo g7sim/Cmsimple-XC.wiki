@@ -9,7 +9,7 @@ You should then under "settings" fill in
 
 Now Cmsimple XC is ready. Enjoy!
 
-Cmsimple is a flat-file Cms, which stores textdata in a special html-file. You make a backup of conten.htm in the menu but also  a full-backup (after login) with ....domain.com/backup. 
+Cmsimple is a flat-file Cms, which stores textdata in a special html-file. You can make a backup of content.htm in the menu but also a full-backup (after login) with ....domain.com/backup. 
 After a while You will find the backup-file in the userfiles-directory (top of cms -> files).
 
 (P.S. You should have a powered by link to cmsimple XH.org or cmsimple.org or to the wikipedia article)
