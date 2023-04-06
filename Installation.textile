@@ -9,7 +9,7 @@ You should ofter login fill in under "settings"
 * --  AND SAVE settings
 * Please change now the password under "password" and save - You will be logged out after saving.
 * --
-* If You use https, then please change "line 50 of userfuncs.php ":https://github.com/g7sim/cmsimple-XH-CL/blob/master/cmsimple/userfuncs.php from http://"; to https://";
+* If You use https, then please change "line 50 of userfuncs.php":https://github.com/g7sim/cmsimple-XH-CL/blob/master/cmsimple/userfuncs.php from http://"; to https://";
 
 Now Cmsimple XC is ready. Enjoy!
 
