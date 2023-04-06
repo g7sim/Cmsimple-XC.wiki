@@ -5,6 +5,7 @@ You should then under "settings" fill in
 * The standard editor is Ckeditor 4 : You can change to tinymce4 or tinymce5 ( all of them have several choosable profiles - under plugins :...)
 * Then You should set FA to auto and jquery to auto as well !!!
 * Please change the password under "password" 
+* If You use https the please change "line 50 of userfuncs.php ":https://github.com/g7sim/cmsimple-XH-CL/blob/master/cmsimple/userfuncs.php from http://"; to httpa://";
 
 Cmsimple is a flat-file Cms which stores textdata in a special html-file. Then Cmsimple XC is ready. Enjoy
 
