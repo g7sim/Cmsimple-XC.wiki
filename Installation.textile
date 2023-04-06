@@ -5,7 +5,7 @@ Then put a domain on the installation-directory --- and that was it. Cmsimple XC
 You should ofter login fill in under "settings" 
 * twice Your email (otherwise no email mask will appear and You cannot change the password online)
 * The standard editor is Ckeditor 4 : You can change to tinymce4 or tinymce5 ( all of them have several choosable profiles - under plugins :...)
-* Then You should set FA to auto and jquery to auto as well !!! - version 3.60 ist most reliable 
+* Then You should set FontAwesome(FA 5.13) to auto and jquery to auto as well !!! - version 3.60 ist most reliable and fast
 * --  AND SAVE settings
 * Please change now the password under "password" and save - You will be logged out after saving.
 * --
