@@ -1,10 +1,13 @@
-Just unzip the cmsimple-zip into a directory of Your harddisk and load it up with a ftp client like filezilla portable into a subdirectory of Your webroot. Then put a domain at it and that was it. Cmsimple XC ist ready - the login is "test". 
+Just unzip the cmsimple-zip into a directory of Your harddisk and load it up with a ftp client like filezilla portable into a subdirectory of Your webroot(please do not use the built in linux-zip --- of course the plesk-unzip will function). 
+Then put a domain on the installation-directory --- and that was it. Cmsimple XC ist ready - the login is "test". 
 
-You should then under "settings" fill in 
+You should ofter login  fill in under "settings" 
 * twice Your email (otherwise no email mask will appear and You cannot change the password online)
 * The standard editor is Ckeditor 4 : You can change to tinymce4 or tinymce5 ( all of them have several choosable profiles - under plugins :...)
-* Then You should set FA to auto and jquery to auto as well !!!
-* Please change the password under "password" 
+* Then You should set FA to auto and jquery to auto as well !!! - version 3.60 ist most reliable 
+* --  AND SAVE settings
+* Please change now the password under "password" and save - You will be logged out after saving.
+* --
 * If You use https, then please change "line 50 of userfuncs.php ":https://github.com/g7sim/cmsimple-XH-CL/blob/master/cmsimple/userfuncs.php from http://"; to https://";
 
 Now Cmsimple XC is ready. Enjoy!
