@@ -5,8 +5,11 @@ You should then under "settings" fill in
 * The standard editor is Ckeditor 4 : You can change to tinymce4 or tinymce5 ( all of them have several choosable profiles - under plugins :...)
 * Then You should set FA to auto and jquery to auto as well !!!
 * Please change the password under "password" 
-* If You use https the please change "line 50 of userfuncs.php ":https://github.com/g7sim/cmsimple-XH-CL/blob/master/cmsimple/userfuncs.php from http://"; to httpa://";
+* If You use https, then please change "line 50 of userfuncs.php ":https://github.com/g7sim/cmsimple-XH-CL/blob/master/cmsimple/userfuncs.php from http://"; to https://";
 
-Cmsimple is a flat-file Cms which stores textdata in a special html-file. Then Cmsimple XC is ready. Enjoy
+Now Cmsimple XC is ready. Enjoy!
+
+Cmsimple is a flat-file Cms, which stores textdata in a special html-file. You make a backup of conten.htm in the menu but also  a full-backup (after login) with ....domain.com/backup. 
+After a while You will find the backup-file in the userfiles-directory (top of cms -> files).
 
 (P.S. You should have a powered by link to cmsimple XH.org or cmsimple.org or to the wikipedia article)
