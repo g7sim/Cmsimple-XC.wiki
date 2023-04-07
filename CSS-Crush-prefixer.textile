@@ -12,26 +12,31 @@ You can use "Css-Crush":https://github.com/gtbu/css-crush-p8 with Javascript and
 
 < ?php include 'settings.php'; ?>  or better if(file_exists('settings.php')) include 'settings.php';
 in which You can load crush and the css'es - like
-
-< ?php
+<code>
+<?php
 const csscrush = require('csscrush');
 
 * function crushp(){
 $crushreq = './assets/crush/CssCrush.php'; 
 if (($crushreq) == TRUE) { require_once  $crushreq; }
+</code>
 
-** _css files to handle - this official syntax is disturbing and evtl. needs pathes! See beyond !_**
+** css files to handle - the official syntax is disturbing and evtl. needs pathes and variables! See beyond ! **
 
-csscrush_tag('css/styles.css');
+<code>
+csscrush_tag('css/styles.css');  (php : - needs variable because in functions.php
 
-csscrush.watch('./css/styles.css');
+                             function csscrush_tag($file, $options = [], $tag_attributes = []) {
+                                            $file = csscrush_file($file, $options);...........
+
+csscrush.watch('./css/styles.css'); (js)
 ....}
 
 crushp();
 
 $crushvar = csscrush_tag($crushcss); // Compiles the CSS file and contains the following link tag:
 < link rel="stylesheet" href="css/styles.crush.css" media="all" / >
-....
+</code>
 
 ***
 
