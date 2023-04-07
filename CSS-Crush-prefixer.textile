@@ -9,7 +9,6 @@ You can use "Css-Crush":https://github.com/gtbu/css-crush-p8 with Javascript and
 
 ***
 
-
 < ?php include 'settings.php'; ?>  or better if(file_exists('settings.php')) include 'settings.php';
 in which You can load crush and the css'es - like
 <code>
@@ -21,16 +20,14 @@ $crushreq = './assets/crush/CssCrush.php';
 if (($crushreq) == TRUE) { require_once  $crushreq; }
 </code>
 
-** css files to handle - the official syntax is disturbing and evtl. needs pathes and variables! See beyond ! **
+*** css files to handle : the official syntax is disturbing and evtl. needs pathes and variables! See beyond ! **
 
 <code>
-csscrush_tag('css/styles.css');  (php : - needs variable because in functions.php
+csscrush_tag('css/styles.css');  (php : - needs variable because in lib/functions.php :
 
-                             function csscrush_tag($file, $options = [], $tag_attributes = []) {
-                                            $file = csscrush_file($file, $options);...........
+       function csscrush_tag($file, $options = [], $tag_attributes = []) { $file = csscrush_file($file, $options);...........
 
-csscrush.watch('./css/styles.css'); (js)
-....}
+csscrush.watch('./css/styles.css'); (js !)
 
 crushp();
 
