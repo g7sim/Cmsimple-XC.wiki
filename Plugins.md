@@ -1,6 +1,6 @@
 For Cmsimple XH exists numerous plugins, also for older versions, which may not be compatible with newer versions.. 
 
-* A common problem is the correct short_open_tags = Off_ in the php.ini (instead of false _short_open_tags = On_ which may cause several errors) 
+* A common problem is the correct **short_open_tags = Off** in the php.ini (instead of false short_open_tags = On which may cause several errors) 
 
 short_open_tag = On --- isn't directly a security risk in the sense that it opens a specific vulnerability that attackers can exploit. It's simply an alternative syntax for starting PHP code blocks (<? instead of <?php).
 
