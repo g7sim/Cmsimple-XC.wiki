@@ -1,4 +1,4 @@
-Many providers use DMARC which blocks the inbuilt php-mail()-function. 
+Many providers use now DMARC which blocks the inbuilt php-mail()-function. 
 
 In such cases You can use an email of Your provider or an unsafe email-provider.   
 
