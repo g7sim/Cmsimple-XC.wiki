@@ -13,6 +13,9 @@ You should ofter login fill in under "settings"
 
 * Now Cmsimple XC is ready. Enjoy!
 
+#### Email-Problem
+There has been a common problem with insecure emails for some time now. Many providers have therefore introduced security features like DMARC and do not tolerate PHP mail that obfuscates the sender. If emails aren't arriving, you should install the [PHPmail plugin](There has been a problem with insecure emails for some time now. Many providers have therefore introduced security features like DMARC and do not tolerate PHP mail that obfuscates the sender. If emails aren't arriving, you should install the PHPmail plugin. To do this, you'll need to create SMTP entries (user, password) in the plugin (accessible at the top of the IDE bar). 
+
 Cmsimple XC is a flat-file Cms, which stores textdata in a special html-file. You can make a backup of content.htm in the menu but also a full-backup (after login) with ....yourdomain.com/backup. 
 After a while You will find the backup-file in the userfiles-directory (top of cms -> files).
 
