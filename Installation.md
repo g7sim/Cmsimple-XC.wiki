@@ -1,4 +1,4 @@
-For installation just unzip the cmsimple-zip into a directory of Your harddisk and load it up with a ftp client like _filezilla portable_ into a subdirectory of Your webroot(please do not use the built in linux-zip! --- of course the plesk-unzip in the plesk-filemanager will function). 
+For installation just unzip the cmsimple-xc zip-file into a directory of Your harddisk and load it up with an ftp client like _[filezilla portable](https://portableapps.com/downloading/?a=FileZillaPortable&s=s&p=&d=pa&n=FileZilla%20Client%20Portable&f=FileZillaPortable_3.69.3.paf.exe) into a subdirectory of Your webroot(please do not use the built in linux-zip! --- of course the plesk-unzip in the plesk-filemanager will function). 
 
 Then put a domain on the installation-directory --- and that was it. Cmsimple XC ist ready - the login-password is "test". 
 
