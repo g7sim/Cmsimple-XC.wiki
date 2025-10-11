@@ -1,4 +1,6 @@
-For installation just unzip the cmsimple-xc zip-file into a directory of Your harddisk and load it up with an ftp client like _[filezilla portable](https://portableapps.com/downloading/?a=FileZillaPortable&s=s&p=&d=pa&n=FileZilla%20Client%20Portable&f=FileZillaPortable_3.69.3.paf.exe) into a subdirectory of Your webroot(please do not use the built in linux-zip! --- of course the plesk-unzip in the plesk-filemanager will function).  If You want real security, then You should have the CMS behind a WAF (like mod-security) and evtl. fail2ban (as in a vserver with plesk) and add a CSP (Content Security Policy) to the htaccess.
+For installation just unzip the cmsimple-xc zip-file into a directory of Your harddisk and load it up with an ftp client like _[filezilla portable](https://portableapps.com/downloading/?a=FileZillaPortable&s=s&p=&d=pa&n=FileZilla%20Client%20Portable&f=FileZillaPortable_3.69.3.paf.exe) into a subdirectory of Your webroot(please do not use the built in linux-zip! --- of course the plesk-unzip in the plesk-filemanager will function).  
+
+If You want real security, then You should have the CMS behind a WAF (like mod-security) and evtl. fail2ban (as in a vserver with plesk) and add a CSP (Content Security Policy) to the htaccess.
 
 Next put a domain on the installation-directory --- and that was it. Cmsimple XC ist ready - the login-password is "test". 
 
@@ -14,7 +16,7 @@ You should ofter login fill in under "settings"
 * Now Cmsimple XC is ready. Enjoy!
 
 #### Email-Problem
-There has been a common problem with insecure emails for some time now. Many providers have therefore introduced security features like DMARC and do not tolerate PHP mail that obfuscates the sender. If emails aren't arriving, you should install the [PHPmail plugin](There has been a problem with insecure emails for some time now. Many providers have therefore introduced security features like DMARC and do not tolerate PHP mail that obfuscates the sender. If emails aren't arriving, you should install the PHPmail plugin. To do this, you'll need to create SMTP entries (user, password) in the plugin (accessible at the top of the IDE bar). 
+There has been a common problem with insecure emails for some time now. Many providers have therefore introduced security features like DMARC and do not tolerate PHP mail that obfuscates the sender. If emails aren't arriving, you should install the [PHPmail plugin](There has been a problem with insecure emails for some time now. Many providers have therefore introduced security features like DMARC and do not tolerate PHP mail that obfuscates the sender. If emails aren't arriving, you should install and configure the new [PHPmail plugin](https://github.com/g7sim/phpmailer_xh-25). To do this, you'll need to create SMTP entries (user, password) in the plugin (accessible at the top of the IDE bar). 
 
 Cmsimple XC is a flat-file Cms, which stores textdata in a special html-file. You can make a backup of content.htm in the menu but also a full-backup (after login) with ....yourdomain.com/backup. 
 After a while You will find the backup-file in the userfiles-directory (top of cms -> files).
