@@ -1,6 +1,6 @@
 XSS - Vulnerabilities are a theme for js and css.  
 
-Typesetter Cms uses ckeditor 4.22 , which has some minor security wholes in comparison with the licensed paid higher versions. 
+Cmsimple XH  uses ckeditor 4.22 , which has some minor security wholes in comparison with the licensed paid higher versions. 
 
 * Here are the most effective and straightforward ways to make your ckeditor.js less vulnerable, ranked from most impactful to least (if You want to improve security).
 
